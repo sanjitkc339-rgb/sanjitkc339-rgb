@@ -81,7 +81,7 @@ export function buildProject(project, index, config, theme) {
     title: `${name} — project card`,
     desc: `Project card for ${name} (${repoPath}). ${description}${language ? ` Main language: ${language}.` : ''}${
       tags.length ? ` Tags: ${tags.join(', ')}.` : ''
-    } Opens ${project.url} in a new GitHub tab.`,
+    } Links to ${project.url}.`,
   });
 
   // Header row: accent mark, project name, repository path.
