@@ -1,0 +1,125 @@
+{
+  "username": "sanjitkc339-rgb",
+  "name": "SANJIT",
+  "fullName": "Sanjit K.C.",
+  "role": "Full stack developer building real products for the web",
+  "location": "Lalitpur, Nepal",
+  "about": [
+    {
+      "message": "built Nexlevr landing sections + speed & accessibility audits in TypeScript",
+      "date": "this week"
+    },
+    {
+      "message": "shipped Mythos Forge, a Java + Spring Boot fantasy worldbuilding studio",
+      "date": "Oct 2026"
+    },
+    {
+      "message": "built DivinePages, a sacred-texts reader with search and bookmarks",
+      "date": "Oct 2026"
+    },
+    {
+      "message": "shipped CineVerse, a movie discovery app powered by TMDb",
+      "date": "Sep 2026"
+    },
+    {
+      "message": "built Pokémon Fetcher, a Gen-1 Pokédex powered by PokéAPI",
+      "date": "Sep 2026"
+    },
+    {
+      "message": "init: started building in public while studying BCA at Tribhuvan University",
+      "date": "Sep 2026"
+    }
+  ],
+  "stack": [
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Next.js",
+    "Tailwind CSS",
+    "HTML5",
+    "CSS3",
+    "Node.js",
+    "Express",
+    "Java",
+    "Spring Boot",
+    "PostgreSQL",
+    "Prisma",
+    "Git",
+    "GitHub",
+    "Vite"
+  ],
+  "projects": [
+    {
+      "name": "Mythos Forge",
+      "repo": "Mythos-Forge",
+      "url": "https://github.com/sanjitkc339-rgb/Mythos-Forge",
+      "description": "A fantasy worldbuilding studio with a Java + Spring Boot REST API, seeded worlds, a rich codex and relationship maps.",
+      "language": "Java",
+      "tags": ["Spring Boot", "REST API", "JPA"]
+    },
+    {
+      "name": "CineVerse",
+      "repo": "Movie-Discovery",
+      "url": "https://github.com/sanjitkc339-rgb/Movie-Discovery",
+      "description": "A responsive movie discovery app powered by TMDb, with debounced search, genre filters and a saved watchlist.",
+      "language": "JavaScript",
+      "tags": ["Vanilla JS", "TMDb API", "Responsive"]
+    },
+    {
+      "name": "Pokémon Fetcher",
+      "repo": "Pokemon-Fetcher",
+      "url": "https://github.com/sanjitkc339-rgb/Pokemon-Fetcher",
+      "description": "A Gen-1 Pokédex that fetches all 151 Pokémon from PokéAPI, with search, filters, sorting and detail cards.",
+      "language": "JavaScript",
+      "tags": ["Vanilla JS", "PokéAPI", "Fetch API"]
+    },
+    {
+      "name": "DivinePages",
+      "repo": "DivinePages",
+      "url": "https://github.com/sanjitkc339-rgb/DivinePages",
+      "description": "A distraction-free reader for sacred texts with search, bookmarks and a calm reading view in light or dark mode.",
+      "language": "JavaScript",
+      "tags": ["Vanilla JS", "Search", "Bookmarks"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Portfolio",
+      "url": "https://sanjitkc.netlify.app/",
+      "icon": "portfolio"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/sanjitkc339-rgb",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/sanjit-kc-202574218/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:sanjitkeccy123@gmail.com",
+      "icon": "email"
+    }
+  ],
+  "photo": {
+    "file": "avatar.jpg",
+    "crop": {
+      "left": 502,
+      "top": 25,
+      "size": 450
+    },
+    "mask": "cameo",
+    "tone": {
+      "black": 7,
+      "white": 223,
+      "gamma": 0.94,
+      "darkGamma": 0.88,
+      "hiDetail": 1.6,
+      "blurRadius": 6,
+      "tileDetail": 0.85
+    }
+  }
+}
