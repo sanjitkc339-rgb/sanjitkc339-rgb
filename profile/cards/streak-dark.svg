@@ -89,15 +89,15 @@ text{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,"Li
 <line x1="64" y1="243.39999999999998" x2="918.6" y2="243.39999999999998" stroke="#2E1A1C" stroke-width="1.4"/>
 <text x="64" y="270.4" font-size="14" font-weight="500" fill="#FBF3EC" xml:space="preserve"><tspan fill="#FF5A5E" font-weight="700">11</tspan><tspan fill="#A98F8B" font-weight="500"> active days</tspan><tspan fill="#6E504D">   ·   </tspan><tspan fill="#A98F8B" font-weight="500">best day: </tspan><tspan fill="#FBF3EC" font-weight="600">34 on Dec 21, 2026</tspan></text>
 <text x="64" y="294.4" font-size="14" font-weight="500" fill="#FBF3EC" xml:space="preserve"><tspan fill="#A98F8B" font-weight="500">longest run  </tspan><tspan fill="#FF5A5E" font-weight="700">2 days</tspan><tspan fill="#A98F8B" font-weight="500">  Dec 21 – 22, 2026</tspan><tspan fill="#6E504D">   ·   </tspan><tspan fill="#A98F8B" font-weight="500">current run  </tspan><tspan fill="#FBF3EC" font-weight="700">1 day</tspan><tspan fill="#A98F8B" font-weight="500">  Dec 26, 2026</tspan></text>
-<line x1="938" y1="74" x2="938" y2="298" stroke="#2E1A1C" stroke-width="1.4"/>
-<text x="952" y="80" font-size="14.5" font-weight="500" fill="#A98F8B">total contributions</text>
-<text x="952" y="130" font-size="48" font-weight="800" fill="#FBF3EC">107</text>
-<line x1="952" y1="148" x2="1248" y2="148" stroke="#2E1A1C" stroke-width="1.4"/>
-<text x="952" y="175" font-size="14.5" font-weight="500" fill="#A98F8B">current streak</text>
-<text x="1248" y="208" font-size="28" font-weight="800" fill="#FBF3EC" text-anchor="end">1 day</text>
-<text x="952" y="210" font-size="28" font-weight="800" fill="#A98F8B"></text>
-<text x="952" y="233" font-size="13.5" font-weight="500" fill="#A98F8B">Dec 26, 2026</text>
-<text x="952" y="268" font-size="14.5" font-weight="500" fill="#A98F8B">longest streak</text>
-<text x="1248" y="301" font-size="28" font-weight="800" fill="#FF5A5E" text-anchor="end">2 days</text>
-<text x="952" y="326" font-size="13.5" font-weight="500" fill="#A98F8B">Dec 21 – 22, 2026</text>
+<line x1="938" y1="70" x2="938" y2="312" stroke="#2E1A1C" stroke-width="1.4"/>
+<text x="952" y="70" font-size="14.5" font-weight="500" fill="#A98F8B">total contributions</text>
+<text x="952" y="120" font-size="48" font-weight="800" fill="#FBF3EC">107</text>
+<line x1="952" y1="138" x2="1248" y2="138" stroke="#2E1A1C" stroke-width="1.4"/>
+<text x="952" y="165" font-size="14.5" font-weight="500" fill="#A98F8B">current streak</text>
+<text x="1248" y="198" font-size="28" font-weight="800" fill="#FBF3EC" text-anchor="end">1 day</text>
+<text x="952" y="200" font-size="28" font-weight="800" fill="#A98F8B"></text>
+<text x="952" y="223" font-size="13.5" font-weight="500" fill="#A98F8B">Dec 26, 2026</text>
+<text x="952" y="258" font-size="14.5" font-weight="500" fill="#A98F8B">longest streak</text>
+<text x="1248" y="291" font-size="28" font-weight="800" fill="#FF5A5E" text-anchor="end">2 days</text>
+<text x="952" y="316" font-size="13.5" font-weight="500" fill="#A98F8B">Dec 21 – 22, 2026</text>
 </svg>

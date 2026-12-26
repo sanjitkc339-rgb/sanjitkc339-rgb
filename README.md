@@ -60,14 +60,14 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-mythos-forge-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-mythos-forge-light.svg">
-      <img src="profile/cards/project-1-mythos-forge-light.svg" alt="Project card for Mythos Forge (sanjitkc339-rgb/Mythos-Forge). A fantasy worldbuilding studio with a Java + Spring Boot REST API, seeded worlds, a rich codex and relationship maps. Main language: Java. Tags: Spring Boot, REST API, JPA. Opens https://github.com/sanjitkc339-rgb/Mythos-Forge in a new GitHub tab." width="49%">
+      <img src="profile/cards/project-1-mythos-forge-light.svg" alt="Project card for Mythos Forge (sanjitkc339-rgb/Mythos-Forge). A fantasy worldbuilding studio with a Java + Spring Boot REST API, seeded worlds, a rich codex and relationship maps. Main language: Java. Tags: Spring Boot, REST API, JPA. Links to https://github.com/sanjitkc339-rgb/Mythos-Forge." width="49%">
     </picture>
   </a>
   <a href="https://github.com/sanjitkc339-rgb/Movie-Discovery">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-movie-discovery-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-movie-discovery-light.svg">
-      <img src="profile/cards/project-2-movie-discovery-light.svg" alt="Project card for CineVerse (sanjitkc339-rgb/Movie-Discovery). A responsive movie discovery app powered by TMDb, with debounced search, genre filters and a saved watchlist. Main language: JavaScript. Tags: Vanilla JS, TMDb API, Responsive. Opens https://github.com/sanjitkc339-rgb/Movie-Discovery in a new GitHub tab." width="49%">
+      <img src="profile/cards/project-2-movie-discovery-light.svg" alt="Project card for CineVerse (sanjitkc339-rgb/Movie-Discovery). A responsive movie discovery app powered by TMDb, with debounced search, genre filters and a saved watchlist. Main language: JavaScript. Tags: Vanilla JS, TMDb API, Responsive. Links to https://github.com/sanjitkc339-rgb/Movie-Discovery." width="49%">
     </picture>
   </a>
 </p>
@@ -77,14 +77,14 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-pokemon-fetcher-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-pokemon-fetcher-light.svg">
-      <img src="profile/cards/project-3-pokemon-fetcher-light.svg" alt="Project card for Pokémon Fetcher (sanjitkc339-rgb/Pokemon-Fetcher). A Gen-1 Pokédex that fetches all 151 Pokémon from PokéAPI, with search, filters, sorting and detail cards. Main language: JavaScript. Tags: Vanilla JS, PokéAPI, Fetch API. Opens https://github.com/sanjitkc339-rgb/Pokemon-Fetcher in a new GitHub tab." width="49%">
+      <img src="profile/cards/project-3-pokemon-fetcher-light.svg" alt="Project card for Pokémon Fetcher (sanjitkc339-rgb/Pokemon-Fetcher). A Gen-1 Pokédex that fetches all 151 Pokémon from PokéAPI, with search, filters, sorting and detail cards. Main language: JavaScript. Tags: Vanilla JS, PokéAPI, Fetch API. Links to https://github.com/sanjitkc339-rgb/Pokemon-Fetcher." width="49%">
     </picture>
   </a>
   <a href="https://github.com/sanjitkc339-rgb/DivinePages">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-divinepages-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-divinepages-light.svg">
-      <img src="profile/cards/project-4-divinepages-light.svg" alt="Project card for DivinePages (sanjitkc339-rgb/DivinePages). A distraction-free reader for sacred texts with search, bookmarks and a calm reading view in light or dark mode. Main language: JavaScript. Tags: Vanilla JS, Search, Bookmarks. Opens https://github.com/sanjitkc339-rgb/DivinePages in a new GitHub tab." width="49%">
+      <img src="profile/cards/project-4-divinepages-light.svg" alt="Project card for DivinePages (sanjitkc339-rgb/DivinePages). A distraction-free reader for sacred texts with search, bookmarks and a calm reading view in light or dark mode. Main language: JavaScript. Tags: Vanilla JS, Search, Bookmarks. Links to https://github.com/sanjitkc339-rgb/DivinePages." width="49%">
     </picture>
   </a>
 </p>
