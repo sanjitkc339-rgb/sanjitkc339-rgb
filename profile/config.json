@@ -103,23 +103,5 @@
       "url": "mailto:sanjitkeccy123@gmail.com",
       "icon": "email"
     }
-  ],
-  "photo": {
-    "file": "avatar.jpg",
-    "crop": {
-      "left": 502,
-      "top": 25,
-      "size": 450
-    },
-    "mask": "cameo",
-    "tone": {
-      "black": 7,
-      "white": 223,
-      "gamma": 0.94,
-      "darkGamma": 0.88,
-      "hiDetail": 1.6,
-      "blurRadius": 6,
-      "tileDetail": 0.85
-    }
-  }
+  ]
 }

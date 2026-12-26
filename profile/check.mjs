@@ -132,6 +132,13 @@ for (const file of expectedFiles) {
 /* 3. Numbers match profile/data/github.json exactly                   */
 /* ------------------------------------------------------------------ */
 
+for (const mode of ['light', 'dark']) {
+  const file = `header-${mode}.svg`;
+  const svg = svgText.get(file) ?? '';
+  if (!svg.includes('hooded hacker')) fail(`${file}: header description does not mention the hooded hacker mosaic.`);
+  if (/photo|portrait|avatar/i.test(svg)) fail(`${file}: header still references a photo portrait.`);
+}
+
 const NUMBER_CARDS = ['stats', 'languages', 'streak'];
 for (const name of NUMBER_CARDS) {
   for (const mode of ['light', 'dark']) {

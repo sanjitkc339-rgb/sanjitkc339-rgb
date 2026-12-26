@@ -44,8 +44,8 @@ npm run preview    # http://localhost:4173/profile/preview.html
 
 ## Editing content
 
-- Personal details, about commits, stack, projects, links and photo framing live in `profile/config.json`.
+- Personal details, about commits, stack, projects and links live in `profile/config.json`.
 - Palette and typography live in `profile/lib/theme.mjs` and `profile/lib/svg.mjs`.
-- Card layouts live in `profile/lib/cards/`.
+- Card layouts live in `profile/lib/cards/`; the header's 40×40 pixel-art hacker lives in `profile/lib/hacker-art.mjs`.
 
 After editing, run `npm run render && npm run check` and refresh the preview.

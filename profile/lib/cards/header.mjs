@@ -11,7 +11,7 @@ const MOSAIC_GAP = MOSAIC_PITCH - MOSAIC_TILE;
 const MOSAIC_X = 48;
 const MOSAIC_Y = (H - (GRID_N * MOSAIC_PITCH - MOSAIC_GAP)) / 2;
 
-/** 40×40 rounded-square mosaic of the portrait. Empty background cells use the lightest square. */
+/** 40×40 rounded-square mosaic of the hooded-hacker art. Empty background cells use the lightest square. */
 function mosaicMarkup(card, grid, theme) {
   const id = card.id('mosaicGrid');
   const pitch = MOSAIC_PITCH;
@@ -30,7 +30,7 @@ function mosaicMarkup(card, grid, theme) {
       const x = MOSAIC_X + col * pitch;
       const y = MOSAIC_Y + row * pitch;
       parts.push(
-        `<rect x="${n(x)}" y="${n(y)}" width="${n(tile)}" height="${n(tile)}" rx="1.9" fill="${theme.portrait[level - 1]}"/>`,
+        `<rect x="${n(x)}" y="${n(y)}" width="${n(tile)}" height="${n(tile)}" rx="1.9" fill="${theme.mosaic[level - 1]}"/>`,
       );
     }
   }
@@ -123,7 +123,7 @@ function nameGridMarkup(card, name, theme, layout) {
   return `<g>${parts.join('')}</g>`;
 }
 
-export function buildHeader(config, view, theme, portraitGrid) {
+export function buildHeader(config, view, theme, hackerGrid) {
   const t = theme;
   const card = new Card({
     width: W,
@@ -131,10 +131,10 @@ export function buildHeader(config, view, theme, portraitGrid) {
     theme: t,
     radius: 24,
     title: `${config.fullName} — ${config.role}`,
-    desc: `Header card. A 40 by 40 contribution-square mosaic of ${config.fullName}'s photo on the left. On the right, the name ${config.name} is spelled in a 5 by 7 pixel font on a contribution grid that starts as a random graph and lights up square by square, then loops. ${config.role}. Based in ${config.location}.`,
+    desc: `Header card. A 40 by 40 contribution-square mosaic of a hooded hacker in dark glasses behind a laptop showing a terminal prompt on the left. On the right, the name ${config.name} is spelled in a 5 by 7 pixel font on a contribution grid that starts as a random graph and lights up square by square, then loops. ${config.role}. Based in ${config.location}.`,
   });
 
-  // Subtle warm glow behind the portrait and name; kept faint so empty tiles remain visible.
+  // Subtle warm glow behind the hacker mosaic and the name; kept faint so empty tiles remain visible.
   const glowId = card.id('headerGlow');
   const glow2Id = card.id('headerGlow2');
   card.addDef(
@@ -146,8 +146,8 @@ export function buildHeader(config, view, theme, portraitGrid) {
   card.add(`<ellipse cx="238" cy="214" rx="250" ry="210" fill="url(#${glowId})"/>`);
   card.add(`<ellipse cx="860" cy="210" rx="390" ry="230" fill="url(#${glow2Id})"/>`);
 
-  // Portrait mosaic (static, always present).
-  card.add(mosaicMarkup(card, portraitGrid, t));
+  // Hooded-hacker mosaic (static, always present).
+  card.add(mosaicMarkup(card, hackerGrid, t));
 
   // Name grid on the right.
   const nameLayout = layoutPixelName(config.name, { x: 500, y: 46, tile: 16, gap: 4, maxWidth: 750, margins: 1 });

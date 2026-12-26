@@ -15,7 +15,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadProfileData, prepareView } from './lib/data.mjs';
 import { THEMES } from './lib/theme.mjs';
-import { readPortrait } from './lib/portrait.mjs';
+import { buildHackerGrid } from './lib/hacker-art.mjs';
 import { esc, formatStamp } from './lib/util.mjs';
 import { buildHeader } from './lib/cards/header.mjs';
 import { buildAbout } from './lib/cards/about.mjs';
@@ -54,6 +54,8 @@ if (sample && process.env.GITHUB_ACTIONS) {
 
 const view = prepareView(data);
 view.sample = sample;
+// The header mosaic is a hand-built 40×40 pixel-art hacker, shared by light and dark cards.
+const hackerGrid = buildHackerGrid();
 
 // Project + link card names are shared by README, preview and the files on disk.
 const projectNames = (config.projects ?? []).map((project, index) => `project-${index + 1}-${slugify(project.repo || project.name)}`);
@@ -66,15 +68,9 @@ mkdirSync(CARDS_DIR, { recursive: true });
 
 for (const mode of MODES) {
   const theme = THEMES[mode];
-  const grid = await readPortrait(join(PROFILE_DIR, config.photo.file), {
-    crop: config.photo.crop,
-    mask: config.photo.mask,
-    tone: config.photo.tone,
-    mode,
-  });
 
   const cards = [];
-  cards.push(['header', buildHeader(config, view, theme, grid)]);
+  cards.push(['header', buildHeader(config, view, theme, hackerGrid)]);
   cards.push(['about', buildAbout(config, view, theme)]);
   cards.push(['stack', buildStack(config, view, theme)]);
   cards.push(['stats', buildStats(config, view, theme)]);

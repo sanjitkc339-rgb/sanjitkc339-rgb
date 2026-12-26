@@ -6,7 +6,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg">
-    <img src="profile/cards/header-light.svg" alt="Header card. A 40 by 40 contribution-square mosaic of Sanjit K.C.'s photo on the left. On the right, the name SANJIT is spelled in a 5 by 7 pixel font on a contribution grid that starts as a random graph and lights up square by square, then loops. Full stack developer building real products for the web. Based in Lalitpur, Nepal." width="100%">
+    <img src="profile/cards/header-light.svg" alt="Header card. A 40 by 40 contribution-square mosaic of a hooded hacker in dark glasses behind a laptop showing a terminal prompt on the left. On the right, the name SANJIT is spelled in a 5 by 7 pixel font on a contribution grid that starts as a random graph and lights up square by square, then loops. Full stack developer building real products for the web. Based in Lalitpur, Nepal." width="100%">
   </picture>
 </p>
 

@@ -22,8 +22,8 @@ export const THEMES = {
     surface: '#F7ECE6',
     surfaceRaised: '#FDF8F3',
     squares: ['#F1E2DD', '#F7C6BF', '#F08A80', '#E1141A', '#9A0B10'],
-    // Seven accent shades from deep shadow to bright highlight, used by the 40×40 photo mosaic.
-    portrait: ['#9A0B10', '#AE0D13', '#C30F16', '#DB1218', '#E1141A', '#EC4B4D', '#F58D8B'],
+    // Seven accent shades from deep shadow to bright highlight, used by the 40×40 hacker mosaic.
+    mosaic: ['#9A0B10', '#AE0D13', '#C30F16', '#DB1218', '#E1141A', '#EC4B4D', '#F58D8B'],
     // Six distinguishable language tones inside the crimson family.
     languages: ['#E1141A', '#F0666A', '#9A0B10', '#F3A39D', '#B51219', '#CDB7B0'],
     line: '#EAD3CC',
@@ -47,9 +47,9 @@ export const THEMES = {
     surface: '#1C0E10',
     surfaceRaised: '#231214',
     squares: ['#24100F', '#5A0D12', '#9A1218', '#E1141A', '#FF5A5E'],
-    // Seven accent shades for the 40×40 photo mosaic. Level 1 stays clearly above the empty
-    // square (#24100F) so hair and shoulders read in dark mode; level 7 is the coral highlight.
-    portrait: ['#6A0E14', '#861018', '#A2131A', '#BF171D', '#DC1E24', '#F7474C', '#FF9A94'],
+    // Seven accent shades for the 40×40 hacker mosaic. Level 1 stays clearly above the empty
+    // square (#24100F) so the hood and shoulders read in dark mode; level 7 is the coral highlight.
+    mosaic: ['#6A0E14', '#861018', '#A2131A', '#BF171D', '#DC1E24', '#F7474C', '#FF9A94'],
     languages: ['#FF5A5E', '#FF8D80', '#C2141B', '#F2A49E', '#9A1218', '#7D625E'],
     line: '#2E1A1C',
     shadow: '#000000',
