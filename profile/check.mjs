@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
 import { loadProfileData, prepareView } from './lib/data.mjs';
 import { CYCLE } from './lib/svg.mjs';
-import { esc, formatFullDate, formatInt, formatPercent, formatStamp } from './lib/util.mjs';
+import { esc, formatDateRange, formatInt, formatPercent, formatStamp } from './lib/util.mjs';
 
 const PROFILE_DIR = dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = dirname(PROFILE_DIR);
@@ -189,7 +189,7 @@ if (streakSvg) {
   const plural = (n) => `${n} ${n === 1 ? 'day' : 'days'}`;
   if (!streakSvg.includes(`>${esc(plural(current.length))}</text>`)) fail(`streak-light.svg: current streak ${plural(current.length)} not found.`);
   if (!streakSvg.includes(`>${esc(plural(longest.length))}</text>`)) fail(`streak-light.svg: longest streak ${plural(longest.length)} not found.`);
-  if (longest.length && !streakSvg.includes(esc(formatFullDate(longest.end)))) fail('streak-light.svg: longest streak end date not found.');
+  if (longest.length && !streakSvg.includes(esc(formatDateRange(longest.start, longest.end)))) fail('streak-light.svg: longest streak date range not found.');
 }
 
 /* ------------------------------------------------------------------ */
