@@ -2,6 +2,8 @@
 
 Everything is generated from this repository: the card sources live in `profile/`, the card output in `profile/cards/`, and `README.md` at the root is the profile README itself. There is no hand-edited README.
 
+**Status:** live at [github.com/sanjitkc339-rgb](https://github.com/sanjitkc339-rgb) (repo: [sanjitkc339-rgb/sanjitkc339-rgb](https://github.com/sanjitkc339-rgb/sanjitkc339-rgb)). The publishing steps below were done once and are kept for reference.
+
 ## Publish the profile repo (one time)
 
 1. On GitHub create a **public** repository named exactly **`sanjitkc339-rgb`** (same as the username) under the `sanjitkc339-rgb` account. Do not add a README, `.gitignore` or license when creating it.
