@@ -218,21 +218,22 @@ export function buildStreak(config, view, theme) {
   );
 
   // Vertical divider between graph and stats.
-  card.add(`<line x1="938" y1="74" x2="938" y2="${H - 34}" stroke="${t.border}" stroke-width="1.4"/>`);
+  card.add(`<line x1="938" y1="70" x2="938" y2="${H - 20}" stroke="${t.border}" stroke-width="1.4"/>`);
 
   // Right stats column: total contributions, current streak, longest streak.
-  card.add(card.text(RIGHT_X, 80, 'total contributions', { size: 14.5, weight: 500, fill: t.secondary }));
-  card.add(card.text(RIGHT_X, 130, totalText, { size: 48, weight: 800, fill: t.text }));
-  card.add(`<line x1="${RIGHT_X}" y1="148" x2="${RIGHT_RIGHT}" y2="148" stroke="${t.border}" stroke-width="1.4"/>`);
+  // Kept 16px clear of the bottom edge so the date range never clips.
+  card.add(card.text(RIGHT_X, 70, 'total contributions', { size: 14.5, weight: 500, fill: t.secondary }));
+  card.add(card.text(RIGHT_X, 120, totalText, { size: 48, weight: 800, fill: t.text }));
+  card.add(`<line x1="${RIGHT_X}" y1="138" x2="${RIGHT_RIGHT}" y2="138" stroke="${t.border}" stroke-width="1.4"/>`);
 
-  card.add(card.text(RIGHT_X, 175, 'current streak', { size: 14.5, weight: 500, fill: t.secondary }));
-  card.add(card.text(RIGHT_RIGHT, 208, currentText, { size: 28, weight: 800, fill: current.length ? t.text : t.secondary, anchor: 'end' }));
-  card.add(card.text(RIGHT_X, 210, current.length ? '' : '—', { size: 28, weight: 800, fill: t.secondary }));
-  card.add(card.text(RIGHT_X, 233, currentRange, { size: 13.5, weight: 500, fill: t.secondary }));
+  card.add(card.text(RIGHT_X, 165, 'current streak', { size: 14.5, weight: 500, fill: t.secondary }));
+  card.add(card.text(RIGHT_RIGHT, 198, currentText, { size: 28, weight: 800, fill: current.length ? t.text : t.secondary, anchor: 'end' }));
+  card.add(card.text(RIGHT_X, 200, current.length ? '' : '—', { size: 28, weight: 800, fill: t.secondary }));
+  card.add(card.text(RIGHT_X, 223, currentRange, { size: 13.5, weight: 500, fill: t.secondary }));
 
-  card.add(card.text(RIGHT_X, 268, 'longest streak', { size: 14.5, weight: 500, fill: t.secondary }));
-  card.add(card.text(RIGHT_RIGHT, 301, longestText, { size: 28, weight: 800, fill: longest.length ? t.accent : t.secondary, anchor: 'end' }));
-  card.add(card.text(RIGHT_X, 326, longestRange, { size: 13.5, weight: 500, fill: t.secondary }));
+  card.add(card.text(RIGHT_X, 258, 'longest streak', { size: 14.5, weight: 500, fill: t.secondary }));
+  card.add(card.text(RIGHT_RIGHT, 291, longestText, { size: 28, weight: 800, fill: longest.length ? t.accent : t.secondary, anchor: 'end' }));
+  card.add(card.text(RIGHT_X, 316, longestRange, { size: 13.5, weight: 500, fill: t.secondary }));
 
   // H must accommodate the bottom line; bump the card height above if a longer date range needs it.
   return card;
