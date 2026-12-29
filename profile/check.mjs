@@ -36,7 +36,9 @@ const slugify = (value) =>
 
 const projectNames = (config.projects ?? []).map((project, index) => `project-${index + 1}-${slugify(project.repo || project.name)}`);
 const linkNames = (config.links ?? []).map((link, index) => `link-${slugify(link.icon || link.label || index)}`);
-const baseNames = ['header', 'about', 'stack', 'stats', 'languages', 'streak', 'projects-heading', ...projectNames, ...linkNames, 'footer'];
+const introHeading = String(config.intro?.heading || `Hi, I'm ${config.fullName}`);
+const introText = String(config.intro?.text || `${config.role}. Based in ${config.location}.`);
+const baseNames = ['about', 'stack', 'stats', 'languages', 'streak', 'projects-heading', ...projectNames, ...linkNames, 'footer'];
 const expectedFiles = baseNames.flatMap((name) => [`${name}-light.svg`, `${name}-dark.svg`]);
 
 /* ------------------------------------------------------------------ */
@@ -132,13 +134,6 @@ for (const file of expectedFiles) {
 /* 3. Numbers match profile/data/github.json exactly                   */
 /* ------------------------------------------------------------------ */
 
-for (const mode of ['light', 'dark']) {
-  const file = `header-${mode}.svg`;
-  const svg = svgText.get(file) ?? '';
-  if (!svg.includes('hooded hacker')) fail(`${file}: header description does not mention the hooded hacker mosaic.`);
-  if (/photo|portrait|avatar/i.test(svg)) fail(`${file}: header still references a photo portrait.`);
-}
-
 const NUMBER_CARDS = ['stats', 'languages', 'streak'];
 for (const name of NUMBER_CARDS) {
   for (const mode of ['light', 'dark']) {
@@ -200,7 +195,11 @@ if (!existsSync(README_PATH)) {
   fail('README.md is missing. Run `npm run render`.');
 } else {
   const readme = read(README_PATH);
-  if (/^#\s/m.test(readme.replace(/<!--[\s\S]*?-->/g, '').trim())) fail('README.md has an unexpected markdown H1 before the card layout.');
+  const readmeBody = readme.replace(/<!--[\s\S]*?-->/g, '').trim();
+  if (/^#\s/m.test(readmeBody)) fail('README.md has an unexpected markdown H1.');
+  const introBlock = [`<h1 align="center">${esc(introHeading)}</h1>`, `<p align="center">${esc(introText)}</p>`].join('\n\n');
+  if (!readmeBody.startsWith(introBlock)) fail('README.md must open with the plain intro heading and text.');
+  if (/profile\/cards\/header-/.test(readme)) fail('README.md still references the removed header card.');
 
   const pictures = [...readme.matchAll(/<picture>([\s\S]*?)<\/picture>/g)].map((m) => m[1]);
   if (pictures.length !== baseNames.length) fail(`README.md has ${pictures.length} <picture> blocks, expected ${baseNames.length} (one per card).`);
@@ -287,6 +286,10 @@ if (!existsSync(PREVIEW_PATH)) {
   for (const match of preview.matchAll(/<img [^>]*src="cards\/[^"]+" alt="([^"]*)"/g)) {
     if (!match[1].trim()) fail('preview.html: an <img> is missing alt text.');
   }
+  if (!preview.includes(`>${esc(introHeading)}</h1>`) || !preview.includes(`>${esc(introText)}</p>`)) {
+    fail('preview.html: plain intro heading/text missing from a scheme panel.');
+  }
+  if (/cards\/header-/.test(preview)) fail('preview.html still shows the removed header card.');
 }
 
 /* ------------------------------------------------------------------ */

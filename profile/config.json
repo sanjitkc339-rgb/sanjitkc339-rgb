@@ -4,6 +4,10 @@
   "fullName": "Sanjit K.C.",
   "role": "Full stack developer building real products for the web",
   "location": "Lalitpur, Nepal",
+  "intro": {
+    "heading": "Hi, I'm Sanjit K.C.",
+    "text": "Full stack developer building real products for the web. Based in Lalitpur, Nepal."
+  },
   "about": [
     {
       "message": "built Nexlevr landing sections + speed & accessibility audits in TypeScript",

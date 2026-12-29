@@ -2,13 +2,9 @@
 
 <!-- Cards swap between light and dark with <picture>; each SVG embeds its own font and loops a 12s build/hold/clear animation. -->
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg">
-    <img src="profile/cards/header-light.svg" alt="Header card. A 40 by 40 contribution-square mosaic of a hooded hacker in dark glasses behind a laptop showing a terminal prompt on the left. On the right, the name SANJIT is spelled in a 5 by 7 pixel font on a contribution grid that starts as a random graph and lights up square by square, then loops. Full stack developer building real products for the web. Based in Lalitpur, Nepal." width="100%">
-  </picture>
-</p>
+<h1 align="center">Hi, I'm Sanjit K.C.</h1>
+
+<p align="center">Full stack developer building real products for the web. Based in Lalitpur, Nepal.</p>
 
 <p align="center">
   <picture>
