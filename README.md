@@ -26,7 +26,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
-    <img src="profile/cards/stats-light.svg" alt="Stats card with five towers of stacked blocks. Commits: 99. Pull requests: 0. Issues: 0. Stars: 5. Public repositories: 14. Updated 29 Dec 2026." width="49%">
+    <img src="profile/cards/stats-light.svg" alt="Stats card with five towers of stacked blocks. Commits: 100. Pull requests: 0. Issues: 0. Stars: 5. Public repositories: 14. Updated 29 Dec 2026." width="49%">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
@@ -39,7 +39,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
-    <img src="profile/cards/streak-light.svg" alt="Contribution streak card for the last year. 114 contributions across 12 active days. Current streak: 1 day (Dec 29, 2026). Longest streak: 2 days (Dec 21 – 22, 2026). Best day: 34 on Dec 21, 2026. The full contribution graph fills in, then the longest-streak squares light up one day at a time. Updated 29 Dec 2026." width="100%">
+    <img src="profile/cards/streak-light.svg" alt="Contribution streak card for the last year. 115 contributions across 12 active days. Current streak: 1 day (Dec 29, 2026). Longest streak: 2 days (Dec 21 – 22, 2026). Best day: 34 on Dec 21, 2026. The full contribution graph fills in, then the longest-streak squares light up one day at a time. Updated 29 Dec 2026." width="100%">
   </picture>
 </p>
 
