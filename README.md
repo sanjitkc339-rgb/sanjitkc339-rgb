@@ -4,7 +4,7 @@
 
 <h1 align="center">Hi, I'm Sanjit K.C.</h1>
 
-<p align="center">Full stack developer building real products for the web. Based in Lalitpur, Nepal.</p>
+<p align="center">Full stack developer building real products for the web.</p>
 
 <p align="center">
   <picture>

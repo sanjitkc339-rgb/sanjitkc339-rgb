@@ -45,40 +45,40 @@ text{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,"Li
 }
 @media (prefers-reduced-motion: reduce){*{animation:none !important;}}
 ]]></style>
-<rect x="0" y="0" width="630" height="424" rx="22" fill="#140A0B"/>
-<rect x="0.75" y="0.75" width="628.5" height="422.5" rx="21.25" fill="none" stroke="#2E1A1C" stroke-width="1.5"/>
-<g><rect x="28" y="30" width="9" height="9" rx="1.5" fill="#FF5A5E"/><text x="45" y="40" font-size="20" font-weight="700" fill="#FBF3EC">stats</text><text x="119" y="40" font-size="14" font-weight="500" fill="#A98F8B">git shortlog -sn</text></g>
-<text x="598" y="40" font-size="13" font-weight="500" fill="#A98F8B" text-anchor="end">updated 29 Dec 2026</text>
-<line x1="28" y1="341" x2="602" y2="341" stroke="#2E1A1C" stroke-width="1.5"/>
-<rect class="statDrop0" x="53.4" y="321" width="64" height="19" rx="5" fill="#C2141B"/>
-<rect class="statDrop1" x="53.4" y="297" width="64" height="19" rx="5" fill="#E1141A"/>
-<rect class="statDrop2" x="53.4" y="273" width="64" height="19" rx="5" fill="#C2141B"/>
-<rect class="statDrop2" x="53.4" y="249" width="64" height="19" rx="5" fill="#E1141A"/>
-<rect class="statDrop3" x="53.4" y="225" width="64" height="19" rx="5" fill="#C2141B"/>
-<rect class="statDrop4" x="53.4" y="201" width="64" height="19" rx="5" fill="#E1141A"/>
-<rect class="statDrop5" x="53.4" y="177" width="64" height="19" rx="5" fill="#C2141B"/>
-<rect class="statDrop6" x="53.4" y="153" width="64" height="19" rx="5" fill="#E1141A"/>
-<rect class="statDrop6" x="53.4" y="129" width="64" height="19" rx="5" fill="#FF5A5E"/>
-<g class="statNumber0"><text x="85.4" y="117" font-size="34" font-weight="800" fill="#FBF3EC" text-anchor="middle">99</text></g>
-<text x="85.4" y="368" font-size="15" font-weight="600" fill="#A98F8B" text-anchor="middle">commits</text>
-<rect x="168.2" y="321" width="64" height="19" rx="5" fill="none" stroke="#FF5A5E" stroke-opacity="0.4" stroke-width="1.6" stroke-dasharray="4 4"/>
-<g class="statNumber0"><text x="200.2" y="309" font-size="34" font-weight="800" fill="#A98F8B" text-anchor="middle">0</text></g>
-<text x="200.2" y="368" font-size="15" font-weight="600" fill="#A98F8B" text-anchor="middle">PRs</text>
-<rect x="283" y="321" width="64" height="19" rx="5" fill="none" stroke="#FF5A5E" stroke-opacity="0.4" stroke-width="1.6" stroke-dasharray="4 4"/>
-<g class="statNumber0"><text x="315" y="309" font-size="34" font-weight="800" fill="#A98F8B" text-anchor="middle">0</text></g>
-<text x="315" y="368" font-size="15" font-weight="600" fill="#A98F8B" text-anchor="middle">issues</text>
-<rect class="statDrop7" x="397.8" y="321" width="64" height="19" rx="5" fill="#C2141B"/>
-<rect class="statDrop7" x="397.8" y="297" width="64" height="19" rx="5" fill="#E1141A"/>
-<rect class="statDrop8" x="397.8" y="273" width="64" height="19" rx="5" fill="#C2141B"/>
-<rect class="statDrop9" x="397.8" y="249" width="64" height="19" rx="5" fill="#FF5A5E"/>
-<g class="statNumber0"><text x="429.8" y="237" font-size="34" font-weight="800" fill="#FBF3EC" text-anchor="middle">5</text></g>
-<text x="429.8" y="368" font-size="15" font-weight="600" fill="#A98F8B" text-anchor="middle">stars</text>
-<rect class="statDrop9" x="512.6" y="321" width="64" height="19" rx="5" fill="#C2141B"/>
-<rect class="statDrop9" x="512.6" y="297" width="64" height="19" rx="5" fill="#E1141A"/>
-<rect class="statDrop10" x="512.6" y="273" width="64" height="19" rx="5" fill="#C2141B"/>
-<rect class="statDrop11" x="512.6" y="249" width="64" height="19" rx="5" fill="#E1141A"/>
-<rect class="statDrop12" x="512.6" y="225" width="64" height="19" rx="5" fill="#FF5A5E"/>
-<g class="statNumber0"><text x="544.6" y="213" font-size="34" font-weight="800" fill="#FBF3EC" text-anchor="middle">14</text></g>
-<text x="544.6" y="368" font-size="15" font-weight="600" fill="#A98F8B" text-anchor="middle">repos</text>
-<text x="28" y="408" font-size="11.5" font-weight="500" fill="#A98F8B">commits, PRs &amp; issues: last 12 months · stars &amp; repos: public totals</text>
+<rect x="0" y="0" width="630" height="424" rx="22" fill="#0D1117"/>
+<rect x="0.75" y="0.75" width="628.5" height="422.5" rx="21.25" fill="none" stroke="#30363D" stroke-width="1.5"/>
+<g><rect x="28" y="30" width="9" height="9" rx="1.5" fill="#39D353"/><text x="45" y="40" font-size="20" font-weight="700" fill="#E6EDF3">stats</text><text x="119" y="40" font-size="14" font-weight="500" fill="#8B949E">git shortlog -sn</text></g>
+<text x="598" y="40" font-size="13" font-weight="500" fill="#8B949E" text-anchor="end">updated 29 Dec 2026</text>
+<line x1="28" y1="341" x2="602" y2="341" stroke="#30363D" stroke-width="1.5"/>
+<rect class="statDrop0" x="53.4" y="321" width="64" height="19" rx="5" fill="#196C2E"/>
+<rect class="statDrop1" x="53.4" y="297" width="64" height="19" rx="5" fill="#26A641"/>
+<rect class="statDrop2" x="53.4" y="273" width="64" height="19" rx="5" fill="#196C2E"/>
+<rect class="statDrop2" x="53.4" y="249" width="64" height="19" rx="5" fill="#26A641"/>
+<rect class="statDrop3" x="53.4" y="225" width="64" height="19" rx="5" fill="#196C2E"/>
+<rect class="statDrop4" x="53.4" y="201" width="64" height="19" rx="5" fill="#26A641"/>
+<rect class="statDrop5" x="53.4" y="177" width="64" height="19" rx="5" fill="#196C2E"/>
+<rect class="statDrop6" x="53.4" y="153" width="64" height="19" rx="5" fill="#26A641"/>
+<rect class="statDrop6" x="53.4" y="129" width="64" height="19" rx="5" fill="#56D364"/>
+<g class="statNumber0"><text x="85.4" y="117" font-size="34" font-weight="800" fill="#E6EDF3" text-anchor="middle">99</text></g>
+<text x="85.4" y="368" font-size="15" font-weight="600" fill="#8B949E" text-anchor="middle">commits</text>
+<rect x="168.2" y="321" width="64" height="19" rx="5" fill="none" stroke="#39D353" stroke-opacity="0.4" stroke-width="1.6" stroke-dasharray="4 4"/>
+<g class="statNumber0"><text x="200.2" y="309" font-size="34" font-weight="800" fill="#8B949E" text-anchor="middle">0</text></g>
+<text x="200.2" y="368" font-size="15" font-weight="600" fill="#8B949E" text-anchor="middle">PRs</text>
+<rect x="283" y="321" width="64" height="19" rx="5" fill="none" stroke="#39D353" stroke-opacity="0.4" stroke-width="1.6" stroke-dasharray="4 4"/>
+<g class="statNumber0"><text x="315" y="309" font-size="34" font-weight="800" fill="#8B949E" text-anchor="middle">0</text></g>
+<text x="315" y="368" font-size="15" font-weight="600" fill="#8B949E" text-anchor="middle">issues</text>
+<rect class="statDrop7" x="397.8" y="321" width="64" height="19" rx="5" fill="#196C2E"/>
+<rect class="statDrop7" x="397.8" y="297" width="64" height="19" rx="5" fill="#26A641"/>
+<rect class="statDrop8" x="397.8" y="273" width="64" height="19" rx="5" fill="#196C2E"/>
+<rect class="statDrop9" x="397.8" y="249" width="64" height="19" rx="5" fill="#56D364"/>
+<g class="statNumber0"><text x="429.8" y="237" font-size="34" font-weight="800" fill="#E6EDF3" text-anchor="middle">5</text></g>
+<text x="429.8" y="368" font-size="15" font-weight="600" fill="#8B949E" text-anchor="middle">stars</text>
+<rect class="statDrop9" x="512.6" y="321" width="64" height="19" rx="5" fill="#196C2E"/>
+<rect class="statDrop9" x="512.6" y="297" width="64" height="19" rx="5" fill="#26A641"/>
+<rect class="statDrop10" x="512.6" y="273" width="64" height="19" rx="5" fill="#196C2E"/>
+<rect class="statDrop11" x="512.6" y="249" width="64" height="19" rx="5" fill="#26A641"/>
+<rect class="statDrop12" x="512.6" y="225" width="64" height="19" rx="5" fill="#56D364"/>
+<g class="statNumber0"><text x="544.6" y="213" font-size="34" font-weight="800" fill="#E6EDF3" text-anchor="middle">14</text></g>
+<text x="544.6" y="368" font-size="15" font-weight="600" fill="#8B949E" text-anchor="middle">repos</text>
+<text x="28" y="408" font-size="11.5" font-weight="500" fill="#8B949E">commits, PRs &amp; issues: last 12 months · stars &amp; repos: public totals</text>
 </svg>

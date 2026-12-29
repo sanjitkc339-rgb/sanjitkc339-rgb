@@ -52,7 +52,7 @@ export function customIcon(kind, { x = 0, y = 0, size = 24, color = 'currentColo
 /** Stack tile icon for a tool name from config.json. */
 export function toolIcon(name, { x = 0, y = 0, size = 24, color } = {}) {
   const def = TOOL_ICONS[name];
-  const fallbackColor = color ?? '#FBF3EC';
+  const fallbackColor = color ?? '#E6EDF3';
   if (!def) {
     return customIcon('generic', { x, y, size, color: fallbackColor });
   }
@@ -74,6 +74,6 @@ export function linkIcon(kind, { x = 0, y = 0, size = 24, color, cutout } = {}) 
 }
 
 /** Draws simple IconsForge-free check mark inside a circle. */
-export function checkIcon(cx, cy, r, color, stroke = '#FAF0EB') {
+export function checkIcon(cx, cy, r, color, stroke = '#FFFFFF') {
   return `<g><circle cx="${cx}" cy="${cy}" r="${r}" fill="${color}"/><path d="M${cx - r * 0.42} ${cy + r * 0.02}l${r * 0.3} ${r * 0.32} ${r * 0.56}-${r * 0.62}" fill="none" stroke="${stroke}" stroke-width="${Math.max(1.6, r * 0.22)}" stroke-linecap="round" stroke-linejoin="round"/></g>`;
 }

@@ -17,10 +17,10 @@ text{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,"Li
 }
 @media (prefers-reduced-motion: reduce){*{animation:none !important;}}
 ]]></style>
-<rect x="0" y="0" width="1280" height="88" rx="22" fill="#140A0B"/>
-<rect x="0.75" y="0.75" width="1278.5" height="86.5" rx="21.25" fill="none" stroke="#2E1A1C" stroke-width="1.5"/>
-<rect class="projectsHeadingMark0" x="32" y="30" width="9" height="9" rx="1.5" fill="#FF5A5E"/>
-<g class="projectsHeadingFade0"><text x="49" y="40" font-size="20" font-weight="700" fill="#FBF3EC">projects</text></g>
-<g class="projectsHeadingFade1"><text x="159" y="40" font-size="14" font-weight="500" fill="#A98F8B">ls ~/projects</text></g>
-<g class="projectsHeadingFade2"><text x="1248" y="40" font-size="13" font-weight="500" fill="#A98F8B" text-anchor="end">4 featured repositories · click a card to open GitHub</text></g>
+<rect x="0" y="0" width="1280" height="88" rx="22" fill="#0D1117"/>
+<rect x="0.75" y="0.75" width="1278.5" height="86.5" rx="21.25" fill="none" stroke="#30363D" stroke-width="1.5"/>
+<rect class="projectsHeadingMark0" x="32" y="30" width="9" height="9" rx="1.5" fill="#39D353"/>
+<g class="projectsHeadingFade0"><text x="49" y="40" font-size="20" font-weight="700" fill="#E6EDF3">projects</text></g>
+<g class="projectsHeadingFade1"><text x="159" y="40" font-size="14" font-weight="500" fill="#8B949E">ls ~/projects</text></g>
+<g class="projectsHeadingFade2"><text x="1248" y="40" font-size="13" font-weight="500" fill="#8B949E" text-anchor="end">4 featured repositories · click a card to open GitHub</text></g>
 </svg>

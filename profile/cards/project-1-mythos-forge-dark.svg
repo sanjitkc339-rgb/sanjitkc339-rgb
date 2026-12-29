@@ -28,15 +28,15 @@ text{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,"Li
 }
 @media (prefers-reduced-motion: reduce){*{animation:none !important;}}
 ]]></style>
-<rect x="0" y="0" width="630" height="228" rx="22" fill="#140A0B"/>
-<rect x="0.75" y="0.75" width="628.5" height="226.5" rx="21.25" fill="none" stroke="#2E1A1C" stroke-width="1.5"/>
-<rect class="projectMark0" x="28" y="30" width="10" height="10" rx="2" fill="#FF5A5E"/>
-<g class="projectHead0"><text x="46" y="42" font-size="22" font-weight="700" fill="#FBF3EC">Mythos Forge</text></g>
-<g class="projectHead1"><text x="602" y="41" font-size="12.5" font-weight="500" fill="#A98F8B" text-anchor="end">sanjitkc339-rgb/Mythos-Forge</text></g>
-<g class="projectDesc0"><text x="28" y="88" font-size="15.5" font-weight="500" fill="#FBF3EC">A fantasy worldbuilding studio with a Java + Spring Boot REST</text></g>
-<g class="projectDesc1"><text x="28" y="113.5" font-size="15.5" font-weight="500" fill="#FBF3EC">API, seeded worlds, a rich codex and relationship maps.</text></g>
-<g class="projectLang0"><circle cx="33" cy="196.5" r="5" fill="#E76F51"/><text x="46" y="201.5" font-size="15" font-weight="600" fill="#A98F8B">Java</text></g>
-<g class="projectTag0"><rect x="342.4" y="182" width="109.8" height="30" rx="10" fill="#1C0E10" stroke="#2E1A1C" stroke-width="1.4"/><text x="397.3" y="201.5" font-size="13" font-weight="600" fill="#A98F8B" text-anchor="middle">Spring Boot</text></g>
-<g class="projectTag1"><rect x="460.2" y="182" width="86.4" height="30" rx="10" fill="#1C0E10" stroke="#2E1A1C" stroke-width="1.4"/><text x="503.4" y="201.5" font-size="13" font-weight="600" fill="#A98F8B" text-anchor="middle">REST API</text></g>
-<g class="projectTag2"><rect x="554.6" y="182" width="47.4" height="30" rx="10" fill="#1C0E10" stroke="#2E1A1C" stroke-width="1.4"/><text x="578.3" y="201.5" font-size="13" font-weight="600" fill="#A98F8B" text-anchor="middle">JPA</text></g>
+<rect x="0" y="0" width="630" height="228" rx="22" fill="#0D1117"/>
+<rect x="0.75" y="0.75" width="628.5" height="226.5" rx="21.25" fill="none" stroke="#30363D" stroke-width="1.5"/>
+<rect class="projectMark0" x="28" y="30" width="10" height="10" rx="2" fill="#39D353"/>
+<g class="projectHead0"><text x="46" y="42" font-size="22" font-weight="700" fill="#E6EDF3">Mythos Forge</text></g>
+<g class="projectHead1"><text x="602" y="41" font-size="12.5" font-weight="500" fill="#8B949E" text-anchor="end">sanjitkc339-rgb/Mythos-Forge</text></g>
+<g class="projectDesc0"><text x="28" y="88" font-size="15.5" font-weight="500" fill="#E6EDF3">A fantasy worldbuilding studio with a Java + Spring Boot REST</text></g>
+<g class="projectDesc1"><text x="28" y="113.5" font-size="15.5" font-weight="500" fill="#E6EDF3">API, seeded worlds, a rich codex and relationship maps.</text></g>
+<g class="projectLang0"><circle cx="33" cy="196.5" r="5" fill="#B07219"/><text x="46" y="201.5" font-size="15" font-weight="600" fill="#8B949E">Java</text></g>
+<g class="projectTag0"><rect x="342.4" y="182" width="109.8" height="30" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1.4"/><text x="397.3" y="201.5" font-size="13" font-weight="600" fill="#8B949E" text-anchor="middle">Spring Boot</text></g>
+<g class="projectTag1"><rect x="460.2" y="182" width="86.4" height="30" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1.4"/><text x="503.4" y="201.5" font-size="13" font-weight="600" fill="#8B949E" text-anchor="middle">REST API</text></g>
+<g class="projectTag2"><rect x="554.6" y="182" width="47.4" height="30" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1.4"/><text x="578.3" y="201.5" font-size="13" font-weight="600" fill="#8B949E" text-anchor="middle">JPA</text></g>
 </svg>

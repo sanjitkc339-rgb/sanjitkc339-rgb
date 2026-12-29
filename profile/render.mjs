@@ -59,7 +59,7 @@ const linkNames = (config.links ?? []).map((link, index) => `link-${slugify(link
 
 // The README opens with a plain text intro instead of an artwork card.
 const introHeading = String(config.intro?.heading || `Hi, I'm ${config.fullName}`);
-const introText = String(config.intro?.text || `${config.role}. Based in ${config.location}.`);
+const introText = String(config.intro?.text || `${config.role}.`);
 
 /** @type {Record<string, Record<string, {file:string, alt:string, width:number, height:number}>>} */
 const meta = {};
@@ -243,10 +243,10 @@ const previewHtml = `<!doctype html>
   <meta name="color-scheme" content="dark">
   <title>${esc(config.fullName)} — GitHub README preview</title>
   <style>
-    :root { color-scheme: dark; --page: #120b0c; --panel: #1d1214; --line: #352124; --ink: #FBF3EC; --muted: #B9A29E; --accent: #FF5A5E; }
+    :root { color-scheme: dark; --page: #010409; --panel: #0D1117; --line: #30363D; --ink: #E6EDF3; --muted: #8B949E; --accent: #3FB950; }
     * { box-sizing: border-box; }
     html { background: var(--page); }
-    body { margin: 0; background: radial-gradient(1100px 520px at 50% -8%, #34151a 0%, var(--page) 62%); color: var(--ink); font: 15px/1.55 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; padding: 44px 24px 56px; }
+    body { margin: 0; background: radial-gradient(1100px 520px at 50% -8%, #12271A 0%, var(--page) 62%); color: var(--ink); font: 15px/1.55 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; padding: 44px 24px 56px; }
     .shell { width: 960px; max-width: 100%; margin: 0 auto; }
     .eyebrow { margin: 0 0 10px; color: var(--accent); font: 600 12px/1.4 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 0.14em; text-transform: uppercase; }
     h1 { margin: 0 0 12px; font-size: 30px; line-height: 1.18; letter-spacing: -0.02em; font-weight: 700; }
@@ -262,11 +262,11 @@ const previewHtml = `<!doctype html>
     .panel-title h2 { margin: 0; font-size: 15px; font-weight: 700; letter-spacing: 0.01em; }
     .panel-head code { color: var(--muted); font: 500 12px/1.3 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
     .swatch { width: 14px; height: 14px; border-radius: 4px; display: inline-block; }
-    .swatch-light { background: #FBF3EC; border: 1.5px solid #EAD3CC; }
-    .swatch-dark { background: #140A0B; border: 1.5px solid #2E1A1C; }
+    .swatch-light { background: #FFFFFF; border: 1.5px solid #D0D7DE; }
+    .swatch-dark { background: #0D1117; border: 1.5px solid #30363D; }
     .github-page { padding: 32px 32px 40px; overflow-x: auto; }
-    .github-page.light { background: #ffffff; color: #1E0B0C; }
-    .github-page.dark { background: #0d1117; color: #FBF3EC; }
+    .github-page.light { background: #FFFFFF; color: #1F2328; }
+    .github-page.dark { background: #0D1117; color: #E6EDF3; }
     .readme { width: 896px; margin: 0 auto; font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
     .readme h1 { margin: 0 0 8px; padding: 0; border: 0; font-size: 30px; line-height: 1.2; font-weight: 700; letter-spacing: -0.02em; text-align: center; }
     .readme p { margin: 0 0 16px; text-align: center; }
@@ -280,8 +280,10 @@ const previewHtml = `<!doctype html>
     .readme a.w-49 { width: 49%; }
     .readme a.w-23 { width: 23%; }
     .readme a.card-link img { display: block; width: 100%; }
-    .readme a.card-link:hover { outline: 2px solid #E1141A; outline-offset: 4px; }
-    .readme a.card-link:focus-visible { outline: 2px solid #E1141A; outline-offset: 4px; }
+    .readme a.card-link:hover { outline: 2px solid #1A7F37; outline-offset: 4px; }
+    .readme a.card-link:focus-visible { outline: 2px solid #1A7F37; outline-offset: 4px; }
+    .github-page.dark .readme a.card-link:hover,
+    .github-page.dark .readme a.card-link:focus-visible { outline-color: #3FB950; }
     .footnote { margin: 6px 0 0; color: var(--muted); font-size: 12.5px; }
     .footnote code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--ink); }
     @media (max-width: 1020px) { body { padding: 28px 12px 40px; } .github-page { padding: 20px 16px 26px; } }

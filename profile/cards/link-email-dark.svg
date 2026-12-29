@@ -17,13 +17,13 @@ text{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,"Li
 }
 @media (prefers-reduced-motion: reduce){*{animation:none !important;}}
 ]]></style>
-<rect x="0" y="0" width="292" height="88" rx="20" fill="#140A0B"/>
-<rect x="0.75" y="0.75" width="290.5" height="86.5" rx="19.25" fill="none" stroke="#2E1A1C" stroke-width="1.5"/>
-<g class="linkTile0"><rect x="18" y="19" width="50" height="50" rx="15" fill="#FF5A5E"/><svg x="29" y="30" width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-      <rect x="2.7" y="5.2" width="18.6" height="13.6" rx="3" stroke="#140A0B" stroke-width="1.9"/>
-      <path d="m4.2 7 7.8 5.9L19.8 7" stroke="#140A0B" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="0" y="0" width="292" height="88" rx="20" fill="#0D1117"/>
+<rect x="0.75" y="0.75" width="290.5" height="86.5" rx="19.25" fill="none" stroke="#30363D" stroke-width="1.5"/>
+<g class="linkTile0"><rect x="18" y="19" width="50" height="50" rx="15" fill="#39D353"/><svg x="29" y="30" width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <rect x="2.7" y="5.2" width="18.6" height="13.6" rx="3" stroke="#0D1117" stroke-width="1.9"/>
+      <path d="m4.2 7 7.8 5.9L19.8 7" stroke="#0D1117" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
     </svg></g>
-<g class="linkText0"><text x="82" y="42" font-size="19" font-weight="700" fill="#FBF3EC">Email</text></g>
-<g class="linkText1"><text x="82" y="62" font-size="11.5" font-weight="500" fill="#A98F8B">sanjitkeccy123@gmail.com</text></g>
-<g class="linkArrow0"><path d="M257 44h14M264.5 37.5l6.5 6.5-6.5 6.5" fill="none" stroke="#A98F8B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="linkText0"><text x="82" y="42" font-size="19" font-weight="700" fill="#E6EDF3">Email</text></g>
+<g class="linkText1"><text x="82" y="62" font-size="11.5" font-weight="500" fill="#8B949E">sanjitkeccy123@gmail.com</text></g>
+<g class="linkArrow0"><path d="M257 44h14M264.5 37.5l6.5 6.5-6.5 6.5" fill="none" stroke="#8B949E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
 </svg>

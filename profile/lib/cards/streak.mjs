@@ -159,8 +159,8 @@ export function buildStreak(config, view, theme) {
       const x = GRID_X + col * pitch;
       const y = GRID_Y + row * pitch;
       const cls = flareBuild(longest.length === 1 ? 0 : i / (longest.length - 1));
-      const overlayFill = t.mode === 'dark' ? '#FFE4DF' : t.accent;
-      const overlayRing = t.mode === 'dark' ? t.accent : t.text;
+      const overlayFill = t.mode === 'dark' ? t.accentPale : t.accent;
+      const overlayRing = t.text;
       overlay.push(
         `<rect class="${cls}" x="${n(x - 1.2)}" y="${n(y - 1.2)}" width="${n(tile + 2.4)}" height="${n(tile + 2.4)}" rx="${n(radius + 1)}" fill="${overlayFill}" stroke="${overlayRing}" stroke-width="2"/>`,
       );

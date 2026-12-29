@@ -1,54 +1,56 @@
 /**
- * Colour tokens. The core palette follows the brief:
- *   light  — card #FBF3EC, border #EAD3CC, text #1E0B0C, secondary #7A5E5A
- *   dark   — card #140A0B, border #2E1A1C, text #FBF3EC, secondary #A98F8B
- * Extra surface tones are derived from those colours so every card stays in the same family.
+ * Colour tokens for the GitHub-inspired green + black themes:
+ *   light — white cards, GitHub light canvas greys, green accent, GitHub's light contribution ramp
+ *   dark  — near-black cards, GitHub dark canvas greys, bright green accent, GitHub's dark contribution ramp
+ * Each README card carries both variants and swaps automatically with prefers-color-scheme.
  */
 export const THEMES = {
   light: {
     mode: 'light',
-    card: '#FBF3EC',
-    border: '#EAD3CC',
-    text: '#1E0B0C',
-    secondary: '#7A5E5A',
-    faint: '#B7A09A',
-    accent: '#E1141A',
-    accentDeep: '#9A0B10',
-    accentSoft: '#F08A80',
-    accentPale: '#F7C6BF',
-    onAccent: '#FBF3EC',
-    iconTile: '#1E0B0C',
-    iconTileText: '#FBF3EC',
-    surface: '#F7ECE6',
-    surfaceRaised: '#FDF8F3',
-    squares: ['#F1E2DD', '#F7C6BF', '#F08A80', '#E1141A', '#9A0B10'],
-    // Six distinguishable language tones inside the crimson family.
-    languages: ['#E1141A', '#F0666A', '#9A0B10', '#F3A39D', '#B51219', '#CDB7B0'],
-    line: '#EAD3CC',
-    shadow: '#3B1114',
-    logo: '#1E0B0C',
+    card: '#FFFFFF',
+    border: '#D0D7DE',
+    text: '#1F2328',
+    secondary: '#656D76',
+    faint: '#8C959F',
+    accent: '#1A7F37',
+    accentDeep: '#0F5323',
+    accentSoft: '#40C463',
+    accentPale: '#9BE9A8',
+    onAccent: '#FFFFFF',
+    iconTile: '#0D1117',
+    iconTileText: '#FFFFFF',
+    surface: '#F6F8FA',
+    surfaceRaised: '#FFFFFF',
+    // GitHub's light contribution calendar: empty, then levels 1-4.
+    squares: ['#EBEDF0', '#9BE9A8', '#40C463', '#30A14E', '#216E39'],
+    // Six distinguishable language tones inside the green family; the last is neutral "Other".
+    languages: ['#1A7F37', '#40C463', '#0F5323', '#9BE9A8', '#2DA44E', '#6E7781'],
+    line: '#D0D7DE',
+    shadow: '#1F2328',
+    logo: '#1F2328',
   },
   dark: {
     mode: 'dark',
-    card: '#140A0B',
-    border: '#2E1A1C',
-    text: '#FBF3EC',
-    secondary: '#A98F8B',
-    faint: '#6E504D',
-    accent: '#FF5A5E',
-    accentDeep: '#C2141B',
-    accentSoft: '#E1141A',
-    accentPale: '#FF9A9C',
-    onAccent: '#140A0B',
-    iconTile: '#0A0506',
-    iconTileText: '#FBF3EC',
-    surface: '#1C0E10',
-    surfaceRaised: '#231214',
-    squares: ['#24100F', '#5A0D12', '#9A1218', '#E1141A', '#FF5A5E'],
-    languages: ['#FF5A5E', '#FF8D80', '#C2141B', '#F2A49E', '#9A1218', '#7D625E'],
-    line: '#2E1A1C',
+    card: '#0D1117',
+    border: '#30363D',
+    text: '#E6EDF3',
+    secondary: '#8B949E',
+    faint: '#6E7681',
+    accent: '#39D353',
+    accentDeep: '#196C2E',
+    accentSoft: '#56D364',
+    accentPale: '#AFF5B4',
+    onAccent: '#0D1117',
+    iconTile: '#000000',
+    iconTileText: '#E6EDF3',
+    surface: '#161B22',
+    surfaceRaised: '#21262D',
+    // GitHub's dark contribution calendar: empty, then levels 1-4.
+    squares: ['#161B22', '#0E4429', '#006D32', '#26A641', '#39D353'],
+    languages: ['#39D353', '#7EE787', '#2EA043', '#AFF5B4', '#1F883D', '#8B949E'],
+    line: '#30363D',
     shadow: '#000000',
-    logo: '#FBF3EC',
+    logo: '#E6EDF3',
   },
 };
 
@@ -77,12 +79,12 @@ export const TOOL_ICONS = {
   'REST API': { custom: 'api', color: '#FF8A8D' },
 };
 
-/** Language dot colours for project cards. */
+/** GitHub Linguist language dot colours for project cards. */
 export const LANGUAGE_COLORS = {
-  Java: '#E76F51',
-  JavaScript: '#F2D14B',
-  TypeScript: '#5B9BFF',
-  CSS: '#B18CFF',
-  HTML: '#FF6B45',
-  default: '#F08A80',
+  Java: '#B07219',
+  JavaScript: '#F1E05A',
+  TypeScript: '#3178C6',
+  CSS: '#663399',
+  HTML: '#E34C26',
+  default: '#2DA44E',
 };

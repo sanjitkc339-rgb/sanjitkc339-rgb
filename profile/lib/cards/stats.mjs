@@ -114,8 +114,8 @@ export function buildStats(config, view, theme) {
         const y = BASELINE - BLOCK_H - row * (BLOCK_H + BLOCK_GAP);
         const rowWeight = blocks > 1 ? row / (blocks - 1) : 1;
         const delta = clamp(0.58 * colWeight + 0.42 * (rowWeight * (blocks - 1)) / (MAX_BLOCKS - 1), 0, 1);
-        // Ribbed crimson blocks: deeper shades lower down, hot accent at the top.
-        let fill = t.accent;
+        // Ribbed green blocks: deeper shades lower down, bright accent at the top.
+        let fill = t.accentSoft;
         if (row < blocks - 1) fill = row % 2 === 0 ? t.accentDeep : t.squares[3];
         layers.push(
           `<rect class="${dropClass(delta)}" x="${n(blockX)}" y="${n(y)}" width="${BLOCK_W}" height="${BLOCK_H}" rx="5" fill="${fill}"/>`,

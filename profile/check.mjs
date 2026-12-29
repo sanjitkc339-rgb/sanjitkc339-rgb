@@ -37,7 +37,7 @@ const slugify = (value) =>
 const projectNames = (config.projects ?? []).map((project, index) => `project-${index + 1}-${slugify(project.repo || project.name)}`);
 const linkNames = (config.links ?? []).map((link, index) => `link-${slugify(link.icon || link.label || index)}`);
 const introHeading = String(config.intro?.heading || `Hi, I'm ${config.fullName}`);
-const introText = String(config.intro?.text || `${config.role}. Based in ${config.location}.`);
+const introText = String(config.intro?.text || `${config.role}.`);
 const baseNames = ['about', 'stack', 'stats', 'languages', 'streak', 'projects-heading', ...projectNames, ...linkNames, 'footer'];
 const expectedFiles = baseNames.flatMap((name) => [`${name}-light.svg`, `${name}-dark.svg`]);
 

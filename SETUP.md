@@ -47,7 +47,7 @@ npm run preview    # http://localhost:4173/profile/preview.html
 ## Editing content
 
 - Personal details, the plain README intro, about commits, stack, projects and links live in `profile/config.json`.
-- Palette and typography live in `profile/lib/theme.mjs` and `profile/lib/svg.mjs`.
+- Palette and typography live in `profile/lib/theme.mjs` (GitHub-inspired green + black light/dark themes) and `profile/lib/svg.mjs`.
 - Card layouts live in `profile/lib/cards/`. The README opens with a plain centered intro from `intro` in `profile/config.json`; the cards follow.
 
 After editing, run `npm run render && npm run check` and refresh the preview.
