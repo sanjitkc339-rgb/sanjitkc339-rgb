@@ -194,7 +194,7 @@ if (streakSvg) {
 if (!existsSync(README_PATH)) {
   fail('README.md is missing. Run `npm run render`.');
 } else {
-  const readme = read(README_PATH);
+  const readme = read(README_PATH).replace(/\r\n/g, '\n');
   const readmeBody = readme.replace(/<!--[\s\S]*?-->/g, '').trim();
   if (/^#\s/m.test(readmeBody)) fail('README.md has an unexpected markdown H1.');
   const introBlock = [`<h1 align="center">${esc(introHeading)}</h1>`, `<p align="center">${esc(introText)}</p>`].join('\n\n');
