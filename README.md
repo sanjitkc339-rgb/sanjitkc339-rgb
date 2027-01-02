@@ -26,12 +26,12 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
-    <img src="profile/cards/stats-light.svg" alt="Stats card with five towers of stacked blocks. Commits: 134. Pull requests: 0. Issues: 0. Stars: 5. Public repositories: 16. Updated 1 Jan 2027." width="49%">
+    <img src="profile/cards/stats-light.svg" alt="Stats card with five towers of stacked blocks. Commits: 135. Pull requests: 0. Issues: 0. Stars: 5. Public repositories: 16. Updated 2 Jan 2027." width="49%">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg">
-    <img src="profile/cards/languages-light.svg" alt="Languages card: a 10 by 10 grid where every square is 1% of code bytes, filled in square by square. JavaScript 51.6%, CSS 22.5%, TypeScript 13.9%, HTML 10.5%, Java 1.4%. Total 1.5 MB across public repository languages. Updated 1 Jan 2027." width="49%">
+    <img src="profile/cards/languages-light.svg" alt="Languages card: a 10 by 10 grid where every square is 1% of code bytes, filled in square by square. JavaScript 51.6%, CSS 22.5%, TypeScript 13.9%, HTML 10.5%, Java 1.4%. Total 1.5 MB across public repository languages. Updated 2 Jan 2027." width="49%">
   </picture>
 </p>
 
@@ -39,7 +39,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
-    <img src="profile/cards/streak-light.svg" alt="Contribution streak card for the last year. 151 contributions across 14 active days. Current streak: 2 days (Dec 31, 2026 – Jan 1, 2027). Longest streak: 2 days (Dec 31, 2026 – Jan 1, 2027). Best day: 34 on Dec 21, 2026. The full contribution graph fills in, then the longest-streak squares light up one day at a time. Updated 1 Jan 2027." width="100%">
+    <img src="profile/cards/streak-light.svg" alt="Contribution streak card for the last year. 152 contributions across 15 active days. Current streak: 3 days (Dec 31, 2026 – Jan 2, 2027). Longest streak: 3 days (Dec 31, 2026 – Jan 2, 2027). Best day: 34 on Dec 21, 2026. The full contribution graph fills in, then the longest-streak squares light up one day at a time. Updated 2 Jan 2027." width="100%">
   </picture>
 </p>
 
